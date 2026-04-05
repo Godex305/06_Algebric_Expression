@@ -1,0 +1,31 @@
+# script
+#Slide1Intro
+
+Hello Learners. 
+In the topic of algebraic expressions, today we will talk about the factorisation of the expression a squared minus b squared.
+Before starting, I you have't watched the expansion of a squared minus b squared you can watch it first by taping the i button.
+
+# Slide 2 Aimm and Working 
+
+So, our aim in today's video is to determine the factorisation of the algebraic expression a squared minus b squared.
+consider the term, a squared minus  b squared. Which can be re written as aa minus bb.
+Now, before moving forward, we will do one adjustment in the right hand side. Which is adding and and subtracting ab. So the right hand side becomes aa minus ab plus ab plus bb. Carefully note that this adjustment will maintain the equality since we are adding and subtracting the same term at the same side.
+Now, by carefully observing first two terms we get that both term contains a as their common factor so by taking a common form the both terms we can rewrite it as a times a minus b. 
+Similarly, by observing the last two terms we get that both terms contains b as their common factor. Now by tacking b common from the both terms we can rewrite it as a minus b times b. 
+As we can see in the next step both terms contains a minus b as their common factor. So, by tacking a minus b common we get a plus b times a minus b.
+Hence, we are done with the factorisation.
+
+ Slide 3 Conclusion
+At last we have that a squared minus b squared can be factorised into a + b times a minus b. Which is another fundamental algebraic identity.
+
+Now, let us see one application of this identity with the help of an example.
+The example is asking us to factorise 25 x squared minus 49 with the help of above identity. 
+We will proceed step wise.
+In step one, 
+ we will convert the first term in some power of 2. For this we will factorise that term. Which will yield that 25 x squared can be written as 5x whole squared.
+In the step 2, we will do the same thing but with thw last term. Which gives that 49 can be written as 7 squared.
+Now, we are entering in the our final step, in which we will factorise the given expression by comparing it with given identity.
+On comparing, we get that a must be 5x and b must be 7. So by substituting the their values in the given identity. We get that 25 x squared minus 49 is equal to a plus b times a minus b which is same as 5x plus 7 times 5x minus 7.
+
+# Slide 4 outro
+Thanks for watching. I hope that t you have enjoyed this tutorial we will meet in the next video.
